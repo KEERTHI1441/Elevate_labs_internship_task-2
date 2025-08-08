@@ -1,0 +1,33 @@
+Return-Path: <support@paypalsecurity.com>
+Received: from mail.fakebanking.com (mail.fakebanking.com. [203.0.113.5])
+        by mx.google.com with ESMTP id abc123xyz456
+        for <user@example.com>;
+        Tue, 06 Aug 2025 12:34:56 -0700 (PDT)
+From: PayPal Alert <support@paypalsecurity.com>
+Reply-To: helpcenter@secure-paypal-verification.com
+To: user@example.com
+Subject: Urgent Action Required: Unusual Activity Detected
+Date: Tue, 06 Aug 2025 12:33:00 -0700
+Message-ID: <a1b2c3d4@mail.fakebanking.com>
+MIME-Version: 1.0
+Content-Type: text/html
+
+<html>
+<body>
+<p>Dear Valued Customer,</p>
+
+<p>We detected an <b>unauthorized login attempt</b> from an unknown location.</p>
+
+<p>To protect your account, we've temporarily suspended your access. Please verify your information within <b>24 hours</b> to avoid permanent suspension.</p>
+
+<p><a href="http://paypal.verify-now-secure.com/login">Click here to restore your account</a></p>
+
+<p>Failure to act immediately may result in account termination.</p>
+
+<p>Thank you,<br>
+PayPal Security Team</p>
+
+<hr>
+<p><small>This is an automated message. Do not reply.</small></p>
+</body>
+</html>

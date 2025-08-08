@@ -1,0 +1,18 @@
+# Indicators of Compromise (IOCs) – practice_phish.eml
+
+Sender Email:
+support@paypalsecurity.com
+
+Origin Mail Server:
+mail.fakebanking.com
+203.0.113.5
+
+Phishing URL:
+http://paypal.verify-now-secure.com/login
+
+Suspicious Keywords in Email:
+Urgent
+Suspend
+Verify
+24 hours
+Immediately
